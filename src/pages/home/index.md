@@ -13,7 +13,7 @@ Welcome to the home of Adobe Experience Platform Mobile SDK documentation.
 
 iOS 27 and Swift language support
 
-The latest versions of the Adobe Experience Platform SDK for iOS (5.x.x) support apps built for Apple iOS 27 using the Swift 5 language mode. Support for the Swift 6 language mode is planned for an upcoming major release of the iOS SDKs. See [Current SDK Versions](current-sdk-versions.md) to find our latest SDK versions, or [release notes](release-notes/index.md) for information on changes and updates.
+The latest versions of the Adobe Experience Platform SDK for iOS (5.x.x) support apps built for Apple iOS 27 using the Swift 5 language mode. Support for the Swift 6 language mode is planned for an upcoming major release of the iOS SDKs in Q1 (January) 2027. See [Current SDK Versions](current-sdk-versions.md) to find our latest SDK versions, or [release notes](release-notes/index.md) for information on changes and updates.
 
 <InlineAlert variant="success" slots="heading, text"/>
 
