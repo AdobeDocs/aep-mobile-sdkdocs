@@ -841,7 +841,7 @@ AEPIdentityMap *map = [[AEPIdentityMap alloc] init];
 [AEPMobileEdgeIdentity updateIdentities:map];
 ```
 
-## Operational data synchronization
+## updateOperationalData
 
 Use the platform API below to provide operational data for consent-independent synchronization. Values are sent only when a matching Data Collection rule allows them. This API does not change the user's collect-consent preference. See the [operational data sync tutorial](tutorials/operational-data-consent-independent.md) for rule setup and examples.
 
