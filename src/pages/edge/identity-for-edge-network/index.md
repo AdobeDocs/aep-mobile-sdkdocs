@@ -13,11 +13,15 @@ The Identity for Edge Network mobile extension enables identity management, incl
 
 Use the Identity for Edge Network extension when including the Edge Network extension into an application. The Identity for Edge Network extension is not used with Adobe Solution extensions, which must use the [Identity for Experience Cloud ID Service extension](../../home/base/mobile-core/identity/index.md).
 
+## Tutorials
+
+* [Sync operational data independently of collect consent](tutorials/operational-data-consent-independent.md)
+
 ## Configure the Identity extension in the Data Collection UI
 
 1. In Data Collection UI, in your mobile property, select the **Extensions** tab.
 2. On the **Catalog** tab, locate or search for the **Identity** extension, and select **Install**.
-3. Select or clear **Optimize syncing operational profile data**. The setting is selected by default. For details, see [Optimize syncing operational profile data](#optimize-syncing-operational-profile-data).
+3. Select or clear **Optimize syncing operational profile data**. The setting is selected by default. For details, see [Optimize syncing operational profile data](#optimize-syncing-operational-profile-data) and [Configure operational-data sync optimization](tutorials/operational-data-consent-independent.md#configure-operational-data-sync-optimization).
 4. Select **Save**.
 5. Follow the publishing process to update SDK configuration.
 
@@ -64,7 +68,7 @@ Operational data sync requires these SDK versions or later. Older SDKs ignore th
 
 Identity Tags extension version 2.1.1 adds **Sync Operational Data** under the **Attributes** event category in the rule builder. Select **Identity** as the event extension, then select **Sync Operational Data**. The event has no additional configuration.
 
-The SDK triggers this event when your app calls `updateOperationalData` ([Android](https://github.com/adobe/aepsdk-edgeidentity-android/blob/main/Documentation/api-reference.md#updateoperationaldata), [iOS](https://github.com/adobe/aepsdk-edgeidentity-ios/blob/main/Documentation/api-reference.md#updateoperationaldata)). On iOS, the Adobe Journey Optimizer extension also triggers it with Live Activity tokens.
+The SDK triggers this event when your app calls [`updateOperationalData`](./api-reference.md#updateoperationaldata) ([Android](https://github.com/adobe/aepsdk-edgeidentity-android/blob/main/Documentation/api-reference.md#updateoperationaldata), [iOS](https://github.com/adobe/aepsdk-edgeidentity-ios/blob/main/Documentation/api-reference.md#updateoperationaldata)). On iOS, the Adobe Journey Optimizer extension also triggers it with Live Activity tokens.
 
 ### Forward Operational Data to Edge Network
 

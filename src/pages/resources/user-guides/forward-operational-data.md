@@ -109,7 +109,7 @@ On iOS, select **Live Activity tokens** to also forward push-to-start and update
 
 ### Verify the result
 
-Trigger an operational-data update from your app, such as a call to `Identity.updateOperationalData` that supplies a push notification token under `tokens.pushNotification`. Verify the SDK logs and the device attributes request in Assurance.
+Trigger an operational-data update from your app, such as a call to [`Identity.updateOperationalData`](../../edge/identity-for-edge-network/api-reference.md#updateoperationaldata) that supplies a push notification token under `tokens.pushNotification`. Verify the SDK logs and the device attributes request in Assurance.
 
 If no rule matches, or the matching rules allow none of the supplied fields, no device attributes request is sent. Identity may also skip values it has already confirmed when operational-data sync optimization is enabled.
 

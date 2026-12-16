@@ -843,7 +843,7 @@ AEPIdentityMap *map = [[AEPIdentityMap alloc] init];
 
 ## updateOperationalData
 
-Sends operational data, such as the device timezone and push tokens, to the Edge Network **independently of collect consent**. Use this API for operational data that must reach the user's profile even when the user has not consented to data collection.
+Sends operational data, such as the device timezone and push tokens, to the Edge Network **independently of collect consent**. Use this API for operational data that must reach the user's profile even when the user has not consented to data collection. See the [operational data sync tutorial](tutorials/operational-data-consent-independent.md) for rule setup and end-to-end examples.
 
 <InlineAlert variant="info" slots="text"/>
 
